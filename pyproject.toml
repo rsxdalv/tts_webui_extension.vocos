@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tts_webui_extension.vocos"
-version = "0.0.3"
+version = "0.1.0"
 description = "Vocos is a neural audio codec for high-quality audio compression and reconstruction"
 readme = "README.md"
 authors = [
@@ -25,6 +25,9 @@ Homepage = "https://github.com/rsxdalv/tts_webui_extension.vocos"
 
 [tool.setuptools]
 include-package-data = true
+
+[tool.setuptools.package-data]
+"tts_webui_extension.vocos" = ["ui/*.json", "ui/*.js"]
 
 [tool.setuptools.packages.find]
 # This will find all namespace packages automatically
